@@ -1,0 +1,13 @@
+{
+  "name": "assignment-3-access",
+  "version": "1.0.0",
+  "description": "Course Access Control API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
